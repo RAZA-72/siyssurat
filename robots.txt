@@ -1,0 +1,9 @@
+User-agent: *
+Disallow: /admin-
+Disallow: /student-
+Disallow: /parent-
+Disallow: /faculty-
+Disallow: /donor-
+Disallow: /admission-
+Allow: /
+Sitemap: https://siyssurat.com/sitemap.xml
